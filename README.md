@@ -1,3 +1,8 @@
+#### (Choose your language below / Pilih bahasa dibawah)
+[![English](https://img.shields.io/badge/Language-English-blue)](README-en.md)
+[![Bahasa Indonesia](https://img.shields.io/badge/Language-Indonesia-green)](README.md)
+---
+
 # QuizChat (Endstone)
 QuizChat adalah plugin Endstone untuk Minecraft Bedrock yang memunculkan kuis berhadiah di chat secara otomatis. Pertanyaan diambil dari questions.txt dan muncul setiap beberapa menit sesuai config.
 
