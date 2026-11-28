@@ -1,3 +1,8 @@
+#### (Choose your language below / Pilih bahasa dibawah)
+[![English](https://img.shields.io/badge/Language-English-blue)](README-en.md)
+[![Bahasa Indonesia](https://img.shields.io/badge/Language-Indonesia-green)](README.md)
+---
+
 # QuizChat (Endstone)
 QuizChat is an Endstone plugin for Minecraft Bedrock that automatically triggers in-chat quizzes with rewards. Questions are pulled from `questions.txt` and appear at intervals defined in the configuration.
 
