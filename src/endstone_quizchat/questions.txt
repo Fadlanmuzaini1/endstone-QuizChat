@@ -1,0 +1,323 @@
+# ============================================
+# Pokemon Questions Database (150+)
+# ============================================
+# Format: question|correct_answer|wrong1|wrong2|wrong3|difficulty
+# Difficulty: easy, medium, hard, ultra
+# Empty lines and lines starting with # are ignored
+# ============================================
+
+# ===== EASY QUESTIONS (49) =====
+Apa starter tipe Api di Kanto?|Charmander|Cyndaquil|Torchic|Chimchar|easy
+Apa tipe Pikachu?|Electric|Fire|Water|Grass|easy
+Eevee berevolusi menjadi apa jika menggunakan Thunder Stone?|Jolteon|Flareon|Vaporeon|Espeon|easy
+Di region mana Pokemon Red dan Blue berlangsung?|Kanto|Johto|Hoenn|Sinnoh|easy
+Tipe apa yang kuat melawan tipe Air?|Grass|Fire|Flying|Rock|easy
+Siapa nama Professor yang memberikan Pokedex di Kanto?|Oak|Elm|Birch|Rowan|easy
+Pokemon nomor 1 di National Pokedex adalah?|Bulbasaur|Pikachu|Mew|Charmander|easy
+Pokemon mana yang dikenal sebagai Mouse Pokemon?|Pikachu|Rattata|Raichu|Sandshrew|easy
+Apa tipe Charizard?|Fire Flying|Fire Dragon|Fire|Fire Rock|easy
+Apa nama organisasi kriminal di Kanto?|Team Rocket|Team Magma|Team Aqua|Team Galactic|easy
+Pokemon apa yang berevolusi menjadi Raichu?|Pikachu|Pichu|Plusle|Minun|easy
+Item apa yang digunakan untuk menangkap Pokemon?|Pokeball|Pokedex|Potion|Berry|easy
+Berapa total evolusi Eevee?|8|6|7|9|easy
+Apa tipe Squirtle?|Water|Fire|Grass|Electric|easy
+Siapa rival Red di Pokemon Red?|Blue|Gary|Green|Silver|easy
+Pokemon apa yang menjadi maskot seri ini?|Pikachu|Charizard|Mewtwo|Eevee|easy
+Apa warna Shiny Gyarados?|Red|Blue|Green|Gold|easy
+Magikarp berevolusi menjadi apa?|Gyarados|Milotic|Wailord|Sharpedo|easy
+Biasanya berapa starter Pokemon yang bisa dipilih?|3|2|4|5|easy
+Tipe apa yang mengalahkan tipe Grass?|Fire|Water|Electric|Ground|easy
+Apa nama evolusi Pikachu?|Raichu|Pichu|Pachirisu|Emolga|easy
+Pokemon apa yang berwarna kuning dan selalu tidur?|Abra|Drowzee|Hypno|Slowpoke|easy
+Apa tipe Mewtwo?|Psychic|Dark|Fighting|Normal|easy
+Pokemon mana yang memiliki ekor menyala?|Charmander|Cyndaquil|Chimchar|Fennekin|easy
+Apa tipe Gengar?|Ghost Poison|Ghost Dark|Dark Poison|Ghost|easy
+Pokemon mana yang berwarna pink dan bulat?|Jigglypuff|Clefairy|Chansey|Wigglytuff|easy
+Bagaimana Eevee berevolusi menjadi Vaporeon?|Water Stone|Thunder Stone|Fire Stone|Friendship|easy
+Pokemon mana yang bisa berubah menjadi Pokemon lain?|Ditto|Mew|Zoroark|Smeargle|easy
+Apa warna Bulbasaur?|Green|Blue|Red|Yellow|easy
+Pokemon hantu berwarna ungu adalah?|Gastly|Haunter|Gengar|Misdreavus|easy
+Starter tipe Grass di Kanto adalah?|Bulbasaur|Chikorita|Treecko|Turtwig|easy
+Apa nama Pokemon ular batu?|Onix|Steelix|Arbok|Seviper|easy
+Pokemon kura-kura biru adalah?|Squirtle|Wartortle|Blastoise|Tirtouga|easy
+Apa tipe Geodude?|Rock Ground|Rock|Ground|Rock Steel|easy
+Pokemon coklat yang bisa terbang adalah?|Pidgey|Spearow|Hoothoot|Starly|easy
+Apa nama Pokemon burung api legendaris?|Moltres|Articuno|Zapdos|Ho-Oh|easy
+Pokemon ulat hijau adalah?|Caterpie|Weedle|Wurmple|Sewaddle|easy
+Apa tipe Snorlax?|Normal|Fighting|Ground|Dark|easy
+Pokemon yang terkenal suka tidur adalah?|Snorlax|Abra|Slakoth|Komala|easy
+Bagaimana Eevee berevolusi menjadi Flareon?|Fire Stone|Water Stone|Thunder Stone|Moon Stone|easy
+Apa tipe starter Cyndaquil?|Fire|Electric|Ground|Dark|easy
+Pokemon apa yang berevolusi menjadi Blastoise?|Wartortle|Squirtle|Totodile|Piplup|easy
+Apa nama item untuk menyembuhkan 20 HP?|Potion|Super Potion|Hyper Potion|Max Potion|easy
+Pokemon apa yang berevolusi menjadi Venusaur?|Ivysaur|Bulbasaur|Oddish|Bellsprout|easy
+Apa tipe utama Lugia?|Psychic|Water|Flying|Dragon|easy
+Pokemon apa yang dikenal sebagai Seed Pokemon?|Bulbasaur|Chikorita|Treecko|Turtwig|easy
+Apa nama batu untuk evolusi Jigglypuff?|Moon Stone|Sun Stone|Fire Stone|Leaf Stone|easy
+Berapa maksimal Pokemon dalam satu tim battle standar?|6|5|4|3|easy
+
+# ===== MEDIUM QUESTIONS (66) =====
+Pada generasi berapa tipe Steel diperkenalkan?|Second|First|Third|Fourth|medium
+Pokemon mana yang bisa Mega Evolve menjadi dua bentuk berbeda?|Charizard|Blastoise|Venusaur|Alakazam|medium
+Siapa Champion Pokemon League di Kanto pada Pokemon Red?|Blue|Lance|Steven|Cynthia|medium
+Berapa jumlah tipe Pokemon yang ada saat ini?|18|17|16|19|medium
+Pokemon dengan nomor Pokedex 150 adalah?|Mewtwo|Mew|Dragonite|Articuno|medium
+Di kota mana Gym tipe Psychic berada di Kanto?|Saffron City|Celadon City|Lavender Town|Cerulean City|medium
+Pokemon mana yang bisa mempelajari hampir semua TM?|Mew|Mewtwo|Arceus|Ditto|medium
+Pokemon legendaris mana yang merepresentasikan waktu?|Dialga|Palkia|Giratina|Arceus|medium
+Di region mana Pokemon Diamond dan Pearl berlangsung?|Sinnoh|Hoenn|Kalos|Unova|medium
+Ability apa yang menggandakan Speed saat hujan?|Swift Swim|Chlorophyll|Sand Rush|Shield Dust|medium
+Berapa badge yang dibutuhkan untuk menantang Pokemon League?|8|7|10|6|medium
+Pokemon mana yang dikenal sebagai Genetic Pokemon?|Mewtwo|Mew|Deoxys|Genesect|medium
+Apa nama bentuk regional Vulpix di Alola?|Alolan Vulpix|Galarian Vulpix|Paldean Vulpix|Hisuian Vulpix|medium
+Trio legendaris mana yang terdiri dari Articuno, Zapdos, dan Moltres?|Legendary Birds|Legendary Beasts|Legendary Titans|Legendary Golems|medium
+Tipe apa yang kebal terhadap serangan tipe Ground?|Flying|Water|Grass|Fire|medium
+Pokemon mana yang berevolusi menggunakan Moon Stone?|Clefairy|Eevee|Pikachu|Vulpix|medium
+Di game mana Lucario pertama kali muncul?|Diamond and Pearl|Red and Blue|Gold and Silver|Ruby and Sapphire|medium
+Apa tipe kedua Bulbasaur?|Poison|Grass|Ground|Water|medium
+Starter mana yang memiliki stat Attack tertinggi?|Rillaboom|Blaziken|Infernape|Greninja|medium
+Berapa jumlah Pokemon legendaris di generasi pertama?|5|4|6|3|medium
+Pokemon mana yang dikenal sebagai Tadpole Pokemon?|Poliwag|Squirtle|Wooper|Azurill|medium
+Siapa nama bos Team Rocket?|Giovanni|Cyrus|Ghetsis|Lysandre|medium
+Item apa yang meningkatkan Speed pemegangnya?|Choice Scarf|Choice Band|Choice Specs|Lagging Tail|medium
+Pada generasi berapa Mega Evolution diperkenalkan?|Sixth|Fifth|Fourth|Seventh|medium
+Pokemon mana yang merupakan evolusi dari Riolu?|Lucario|Zoroark|Mienshao|Gallade|medium
+Apa tipe Garchomp?|Dragon Ground|Dragon Flying|Dragon Rock|Dragon Dark|medium
+Bentuk Deoxys mana yang berfokus pada Attack?|Attack Form|Defense Form|Speed Form|Normal Form|medium
+Di mana kamu melawan Red di Pokemon Gold dan Silver?|Mt. Silver|Mt. Coronet|Battle Tower|Cerulean Cave|medium
+Pokemon legendaris mana yang merepresentasikan ruang?|Palkia|Dialga|Giratina|Rayquaza|medium
+Apa nama region di Pokemon Sun and Moon?|Alola|Kalos|Galar|Paldea|medium
+Ability apa yang menggandakan Speed saat cuaca cerah?|Chlorophyll|Swift Swim|Sand Rush|Flash Fire|medium
+Pokemon mana yang merupakan pre-evolusi Pikachu?|Pichu|Raichu|Plusle|Minun|medium
+Pada generasi berapa tipe Dark diperkenalkan?|Second|First|Third|Fourth|medium
+Pokemon legendaris mana yang dikenal sebagai penjaga lautan?|Lugia|Ho-Oh|Kyogre|Manaphy|medium
+Siapa nama rival Gold di Pokemon Gold?|Silver|Gold|Red|Blue|medium
+Item apa yang menyembuhkan semua status condition?|Full Restore|Antidote|Paralyze Heal|Awakening|medium
+Ability apa yang menurunkan Attack lawan saat masuk battle?|Intimidate|Pressure|Drizzle|Mold Breaker|medium
+Di game mana tipe Fairy pertama kali diperkenalkan?|Pokemon X and Y|Pokemon Sun and Moon|Pokemon Sword and Shield|Pokemon Diamond and Pearl|medium
+Pokemon mana yang dikenal sebagai Melody Pokemon?|Meloetta|Jigglypuff|Primarina|Altaria|medium
+Berapa jumlah bentuk Rotom?|6|5|4|7|medium
+Siapa Champion di region Sinnoh?|Cynthia|Steven|Lance|Alder|medium
+Pokemon mana yang memiliki ability Drizzle sebagai ability biasa?|Pelipper|Torkoal|Kyogre|Castform|medium
+Di region mana Pokemon Sword and Shield berlangsung?|Galar|Kalos|Unova|Paldea|medium
+Siapa Champion di Pokemon Black and White?|Alder|N|Iris|Ghetsis|medium
+Pokemon mana yang memiliki ability Drought sebagai ability biasa?|Torkoal|Pelipper|Groudon|Charizard|medium
+Berapa base Speed Gengar?|110|100|120|105|medium
+Pokemon mana yang bertipe Ice Dragon?|Kyurem|Baxcalibur|Regice|Lapras|medium
+Di kota mana Gym tipe Electric berada di Kanto?|Vermilion City|Pewter City|Cerulean City|Fuchsia City|medium
+Pokemon mana yang memiliki ability Huge Power?|Azumarill|Mawile|Medicham|Dedenne|medium
+Generasi berapa Abilities pertama kali diperkenalkan?|Third|Second|Fourth|First|medium
+Pokemon mana yang merupakan evolusi dari Magneton di generasi 4?|Magnezone|Probopass|Electivire|Luxray|medium
+Siapa Elite Four tipe Dragon di Hoenn?|Drake|Lance|Raihan|Clair|medium
+Pokemon mana yang memiliki ability Snow Warning sebagai ability biasa?|Abomasnow|Ninetales|Glaceon|Aurorus|medium
+Berapa base HP Snorlax?|160|150|170|180|medium
+Pokemon mana yang memiliki tipe Water Dark?|Greninja|Sharpedo|Crawdaunt|Samurott|medium
+Di region mana Pokemon Black and White berlangsung?|Unova|Kalos|Sinnoh|Johto|medium
+Ability apa yang menaikkan Attack saat terkena status?|Guts|Moxie|Defiant|Anger Point|medium
+Pokemon mana yang berevolusi dengan Razor Fang di malam hari?|Gligar|Sneasel|Murkrow|Piloswine|medium
+Berapa base Attack Gyarados?|125|130|120|135|medium
+Pokemon mana yang memiliki tipe unik Ice Ghost?|Froslass|Glalie|Mismagius|Chandelure|medium
+Siapa Champion di Pokemon X and Y?|Diantha|Lysandre|Cynthia|Iris|medium
+Pokemon mana yang memiliki ability Technician?|Scizor|Lucario|Heracross|Pinsir|medium
+Berapa jumlah Island Trial Captain di Alola?|7|8|6|5|medium
+Pokemon mana yang berevolusi dengan Friendship di siang hari?|Espeon|Umbreon|Sylveon|Glaceon|medium
+Apa tipe utama Zacian?|Fairy|Steel|Fighting|Psychic|medium
+Pokemon mana yang memiliki signature move Astral Barrage?|Calyrex Shadow Rider|Giratina|Darkrai|Lunala|medium
+
+# ===== HARD QUESTIONS (95) =====
+Berapa probabilitas dasar mendapatkan Shiny pada gen 2–5?|1 in 8192|1 in 4096|1 in 512|1 in 1024|hard
+Pokemon mana yang memiliki total base stat tertinggi tanpa bentuk khusus?|Arceus|Mewtwo|Slaking|Rayquaza|hard
+Pada generasi berapa IV diperkenalkan?|Third|First|Second|Fourth|hard
+Move mana yang memiliki base power tertinggi di game?|Explosion|Giga Impact|Hyper Beam|Fire Blast|hard
+Apa nama hidden ability milik Blaziken?|Speed Boost|Blaze|Flash Fire|Strong Jaw|hard
+Berapa jumlah Pokemon yang diperkenalkan pada generasi pertama?|151|150|152|149|hard
+Tipe apa yang ditambahkan pada generasi keenam?|Fairy|Steel|Dark|None|hard
+Siapa yang menciptakan Mewtwo di game Pokemon?|Blaine and Fuji|Team Rocket|Professor Oak|Mr Fuji|hard
+Pokemon mana yang dikenal sebagai Dewa Pokemon?|Arceus|Mew|Giratina|Rayquaza|hard
+Di Pokemon Red, di mana Mewtwo ditemukan?|Cerulean Cave|Pokemon Tower|Victory Road|Cinnabar Island|hard
+Pokemon mana yang memiliki base Special Defense tertinggi?|Shuckle|Blissey|Lugia|Regice|hard
+Apa nama region di Pokemon Legends Arceus?|Hisui|Sinnoh|Ransei|Ferrum|hard
+Pada tahun berapa Pokemon Red dan Green dirilis di Jepang?|1996|1995|1997|1998|hard
+Pokemon mana yang memiliki bentuk paling banyak?|Alcremie|Unown|Vivillon|Spinda|hard
+Ability apa yang mencegah serangan one-hit KO?|Sturdy|Multiscale|Solid Rock|Thick Fat|hard
+Rata-rata berapa telur yang dibutuhkan untuk mendapatkan Shiny dengan Masuda Method?|683|512|1365|256|hard
+Pseudo-legendary mana yang diperkenalkan di Kanto?|Dragonite|Tyranitar|Salamence|Metagross|hard
+Move tipe Normal mana yang memiliki prioritas tertinggi?|Extreme Speed|Quick Attack|Feint|Follow Me|hard
+Siapa pencipta seri Pokemon?|Satoshi Tajiri|Shigeru Miyamoto|Junichi Masuda|Ken Sugimori|hard
+Fossil Pokemon apa yang didapat dari Helix Fossil?|Omanyte|Kabuto|Aerodactyl|Lileep|hard
+Pokemon mana yang memiliki base Speed 200?|Regieleki|Ninjask|Deoxys Speed|Electrode|hard
+Di game mana Terastallization diperkenalkan?|Scarlet and Violet|Sword and Shield|Sun and Moon|X and Y|hard
+Pokemon mana yang berevolusi hanya saat perangkat dimainkan dalam posisi terbalik?|Inkay|Pancham|Tyrunt|Phantump|hard
+Ability milik Slaking apa yang membuatnya hampir tidak bisa digunakan?|Truant|Slow Start|Defeatist|Stall|hard
+Berapa jumlah Pokemon yang bisa Gigantamax?|32|26|40|18|hard
+Pokemon non-evolusi mana yang memiliki total base stat tertinggi?|Scyther|Chansey|Porygon|Sneasel|hard
+Apa nama signature move milik Rayquaza?|Dragon Ascent|Dragon Rage|Draco Meteor|Outrage|hard
+Pokemon mana yang membutuhkan companion tertentu untuk berevolusi?|Mantyke|Mantine|Remoraid|Qwilfish|hard
+Pada tahun berapa Pokemon Stadium dirilis di Eropa?|2000|1999|2001|1998|hard
+Pokemon mana yang memiliki hidden ability Impostor?|Ditto|Zoroark|Mew|Smeargle|hard
+Pokemon mana yang memiliki BST terendah?|Sunkern|Azurill|Magikarp|Feebas|hard
+Berapa jumlah Pokemon tipe Dragon di generasi pertama?|3|2|4|5|hard
+Move mana yang bisa menembus Protect?|Feint|Seismic Toss|Psyshock|None|hard
+Pokemon mana yang berevolusi menjadi Scizor saat ditukar dengan Metal Coat?|Scyther|Onix|Porygon|Poliwhirl|hard
+Apa hidden ability milik Greninja?|Protean|Torrent|Battle Bond|Rain Dish|hard
+Berapa jumlah bentuk Pikachu dengan topi?|8|6|7|10|hard
+Pokemon mana yang bisa mempelajari semua move?|Smeargle|Mew|Arceus|Ditto|hard
+Di kota mana Pokemon Tower berada di Kanto?|Lavender Town|Saffron City|Celadon City|Pewter City|hard
+Pokemon mana yang menjadi distribusi event pertama di Jepang?|Mew|Celebi|Jirachi|Deoxys|hard
+Berapa maksimal tipe yang bisa dimiliki satu Pokemon secara bersamaan?|2|3|1|4|hard
+Berapa base stat total Garchomp?|600|610|580|590|hard
+Pokemon mana yang memiliki ability Slow Start?|Regigigas|Slaking|Snorlax|Hariyama|hard
+Berapa base Speed Ninjask?|160|150|140|170|hard
+Pokemon mana yang memiliki kombinasi tipe unik Bug Ghost?|Shedinja|Froslass|Spiritomb|Gengar|hard
+Berapa total base stat Tyranitar?|600|610|590|580|hard
+Pokemon mana yang memiliki signature move Make It Rain?|Gholdengo|Meowth|Perrserker|Chi-Yu|hard
+Berapa jumlah Pokemon generasi kedua?|100|101|99|102|hard
+Ability apa yang dimiliki Mimikyu yang menyamarkannya?|Disguise|Illusion|Shadow Tag|Cursed Body|hard
+Pokemon mana yang hanya memiliki satu kelemahan tipe?|Eelektross|Spiritomb|Sableye|Drapion|hard
+Move apa yang mengubah tipe sesuai Plate yang dipegang Arceus?|Judgment|Multi-Attack|Revelation Dance|Techno Blast|hard
+Berapa base Speed Weavile?|125|120|130|115|hard
+Pokemon mana yang memiliki tipe unik Poison Electric?|Toxtricity|Eelektross|Rotom|Magnezone|hard
+Berapa total base stat Metagross?|600|610|590|580|hard
+Ability apa yang dimiliki Aegislash yang mengubah form?|Stance Change|Battle Armor|No Guard|Pressure|hard
+Berapa jumlah Pokemon generasi ketiga?|135|134|136|133|hard
+Pokemon mana yang memiliki base HP terendah selain Shedinja?|Diglett|Pichu|Azurill|Magikarp|hard
+Move apa yang menggandakan damage jika target sudah terkena status?|Hex|Venoshock|Facade|Payback|hard
+Pokemon mana yang berevolusi saat level 20 jika Defense > Attack?|Tyrogue menjadi Hitmonchan|Tyrogue menjadi Hitmonlee|Tyrogue menjadi Hitmontop|None|hard
+Berapa base Special Attack Alakazam?|135|130|140|125|hard
+Pokemon mana yang memiliki tipe unik Dragon Ice?|Kyurem|Baxcalibur|Aurorus|None|hard
+Berapa jumlah Ultra Beast yang diperkenalkan di Gen 7 (tanpa DLC)?|11|9|13|8|hard
+Pokemon mana yang memiliki ability Dark Aura?|Yveltal|Darkrai|Hydreigon|Tyranitar|hard
+Berapa base Defense Toxapex?|152|142|162|132|hard
+Move mana yang memiliki recoil 50% dari damage?|Head Smash|Flare Blitz|Brave Bird|Volt Tackle|hard
+Pokemon mana yang memiliki BST 720?|Mewtwo Mega|Rayquaza Mega|Arceus|Zacian Crowned|hard
+Di Pokemon Emerald, di mana Rayquaza ditemukan sebelum Elite Four?|Sky Pillar|Mt Pyre|Cave of Origin|Victory Road|hard
+Pokemon mana yang hanya bisa berevolusi jika mengetahui move Ancient Power?|Piloswine|Sneasel|Tangela|Yanma|hard
+Item apa yang dibutuhkan untuk mengubah forme Giratina menjadi Origin Form di luar Distortion World?|Griseous Orb|Adamant Orb|Lustrous Orb|Shadow Tag|hard
+Di Pokemon Platinum, siapa Frontier Brain Battle Factory?|Thorton|Palmer|Dahlia|Argenta|hard
+Pokemon mana yang hanya bisa berevolusi jika party memiliki slot kosong?|Nincada|Shedinja|Mantyke|Combee|hard
+Berapa langkah dasar untuk menetas telur pseudo-legendary?|10240|5120|20480|7680|hard
+Pokemon mana yang berevolusi saat mengetahui move Double Hit?|Aipom|Lickitung|Tangela|Yanma|hard
+Di Pokemon Black and White, siapa Champion setelah mengalahkan N?|Alder|Iris|Ghetsis|Cynthia|hard
+Item apa yang menggandakan durasi cuaca yang dibuat oleh holder?|Damp Rock|Smooth Rock|Icy Rock|Heat Rock|hard
+Pokemon mana yang hanya bisa didapatkan melalui Honey Tree di Sinnoh?|Heracross|Combee|Munchlax|Burmy|hard
+Di Pokemon Gold and Silver, siapa Gym Leader tipe Ice?|Pryce|Candice|Glacia|Wulfric|hard
+Pokemon mana yang memiliki gender ratio 100% female?|Chansey|Jynx|Kangaskhan|Miltank|hard
+Berapa friendship minimum agar Golbat berevolusi?|220|200|255|180|hard
+Pokemon mana yang berevolusi di area bermedan magnet di Gen 8 dan sebelumnya?|Magneton|Pikachu|Eevee|Gligar|hard
+Di Pokemon Sun and Moon, siapa Trial Captain tipe Fire?|Kiawe|Lana|Mallow|Sophocles|hard
+Pokemon mana yang memiliki base catch rate terendah di generasi pertama?|Mewtwo|Dragonite|Snorlax|Articuno|hard
+Item apa yang meningkatkan critical hit ratio dua tingkat?|Scope Lens|Razor Claw|Lucky Punch|Stick|hard
+Pokemon mana yang hanya bisa berevolusi saat level up di malam hari dengan Razor Claw?|Sneasel|Gligar|Murkrow|Weavile|hard
+Di Pokemon X and Y, kota mana memiliki Gym tipe Fairy?|Laverre City|Shalour City|Coumarine City|Snowbelle City|hard
+Pokemon mana yang ability-nya berubah menjadi Zen Mode saat HP rendah?|Darmanitan|Minior|Wishiwashi|Eiscue|hard
+Berapa EV maksimum dalam satu stat pada generasi modern?|252|255|510|200|hard
+Pokemon mana yang hanya bisa berevolusi jika ditukar dengan Deep Sea Tooth?|Clamperl|Seadra|Slowpoke|Poliwhirl|hard
+Di Pokemon Sword and Shield, siapa Champion sebelum pemain?|Leon|Mustard|Hop|Raihan|hard
+Pokemon mana yang termasuk Egg Group "No Eggs Discovered"?|Mewtwo|Ditto|Snorlax|Pikachu|hard
+Item apa yang membuat holder kebal terhadap efek flinch?|Covert Cloak|Mental Herb|Quick Claw|Safety Goggles|hard
+Pokemon mana yang signature move-nya menghapus semua stat boost target?|Haze Milotic|Clear Smog Amoonguss|Spectral Thief Marshadow|Core Enforcer Zygarde|hard
+Berapa maksimal PP setelah PP Max digunakan?|8/5 dasar|1.6x dari PP dasar|2x dari PP dasar|+10|hard
+Pokemon mana yang hanya bisa berevolusi jika mengetahui move Mimic di Gen 2?|Sudowoodo|None|Aipom|Lickitung|hard
+Di Pokemon Legends Arceus, item apa yang digunakan untuk mengubah bentuk Enamorus?|Reveal Glass|Griseous Orb|Adamant Orb|Lustrous Orb|hard
+Pokemon mana yang memiliki ability unik Commander?|Tatsugiri|Dondozo|Veluza|Palafin|hard
+
+# ===== ULTRA HARD QUESTIONS (100) =====
+Berapa damage teoritis maksimum yang bisa dihasilkan dalam satu serangan?|Over 700 million|100 million|50 million|1 billion|ultra
+Berapa jumlah Pokemon yang memiliki total base stat tepat 600 tanpa termasuk legendary?|9|7|11|5|ultra
+Pokemon mana yang memiliki kombinasi tipe unik Electric Ghost?|Rotom|Alolan Raichu|Mimikyu|Yamask|ultra
+Berapa persen Pokerus meningkatkan EV yang diperoleh?|100|50|200|25|ultra
+Berapa berat pasti Cosmoem dalam kg?|999.9|899.9|500|1000|ultra
+Berapa jumlah Pokemon yang bisa memiliki ability Levitate?|34|28|42|19|ultra
+Pokemon mana yang memiliki kombinasi tipe Fire Water?|Volcanion|None|Rotom Wash|Empoleon|ultra
+Berapa base Speed Regieleki?|200|180|190|210|ultra
+Berapa jumlah bentuk Unown jika menghitung simbol?|28|26|27|30|ultra
+Glitch apa yang memungkinkan menangkap Mew di Pokemon Red?|Mew Glitch|Missingno|Old Man Glitch|Safari Zone Glitch|ultra
+Berapa jumlah Pokemon generasi pertama yang tidak memiliki evolusi maupun pre-evolusi?|48|52|45|60|ultra
+Pokemon mana yang memiliki total base Defense gabungan tertinggi?|Shuckle|Steelix|Aggron|Bastiodon|ultra
+Berapa jumlah tipe yang tidak memiliki kelemahan jika dikombinasikan dengan Levitate?|1|2|3|0|ultra
+Berapa probabilitas pasti terkena Pokerus?|1 in 21845|1 in 16384|1 in 8192|1 in 32768|ultra
+Pokemon mana yang membutuhkan tepat 2560 langkah untuk menetas?|Magikarp|Pichu|Togepi|Riolu|ultra
+Pokemon mana yang memiliki cry terpanjang di game?|Jynx|Regigigas|Dialga|Kricketune|ultra
+Berapa jumlah Pokemon yang bisa berevolusi melalui trade tanpa item?|8|4|6|10|ultra
+Move mana yang memiliki prioritas terendah yaitu -7?|Trick Room|Roar|Dragon Tail|Patience|ultra
+Berapa total BST pasti Wishiwashi School Form?|620|540|500|600|ultra
+Berapa jumlah Pokemon eksklusif Pokemon Red pada generasi pertama?|11|8|14|10|ultra
+Pokemon mana yang memiliki tepat 1 base HP?|Shedinja|Chansey|Blissey|Wobbuffet|ultra
+Tyrogue bisa berevolusi menjadi berapa Pokemon?|3|2|4|1|ultra
+Berapa berat maksimum Pokemon dalam kg?|999.9|950|1000|888.8|ultra
+Berapa jumlah Pokemon yang bisa memiliki ability Wonder Guard?|1|2|3|0|ultra
+Pokemon mana yang memiliki tepat 10 base HP?|Diglett|Magikarp|Pichu|Azurill|ultra
+Berapa maksimal telur yang bisa dibawa Pokemon?|None|1|6|Infinite|ultra
+Pokemon non-legendary mana yang memiliki BST tertinggi?|Slaking|Dragonite|Tyranitar|Garchomp|ultra
+Berapa total Mega Evolution yang ada?|48|46|50|42|ultra
+Move mana yang memiliki akurasi dasar terendah?|Dynamic Punch|Sing|Hypnosis|Focus Blast|ultra
+Dalam berapa bahasa Pokemon Scarlet dan Violet tersedia?|9|7|10|8|ultra
+Berapa base HP Blissey?|255|250|240|260|ultra
+Pokemon mana yang memiliki kombinasi tipe unik Normal Ghost?|Hisuian Zorua|Shedinja|Mimikyu|Spiritomb|ultra
+Berapa base Attack Slaking?|160|150|170|155|ultra
+Berapa total Pokemon di National Dex hingga generasi 9?|1025|1010|1008|1000|ultra
+Pokemon mana yang memiliki kombinasi tipe unik Grass Fire?|Scovillain|Lilligant|Volcanion|Heatran|ultra
+Berapa prioritas move Protect?|+4|+3|+2|+1|ultra
+Berapa base Defense Shuckle?|230|250|200|210|ultra
+Berapa jumlah Pokemon Paradox di Scarlet and Violet (tanpa DLC)?|14|12|16|10|ultra
+Pokemon mana yang memiliki ability Supreme Overlord?|Kingambit|Bisharp|Hydreigon|Tyranitar|ultra
+Berapa base Speed Dragapult?|142|140|145|138|ultra
+Berapa base Special Defense Blissey?|135|130|140|150|ultra
+Berapa total Pokemon tipe Ghost hingga generasi 9?|64|60|70|55|ultra
+Pokemon mana yang memiliki kombinasi tipe unik Steel Dragon?|Duraludon|Dialga|Archaludon|None|ultra
+Berapa prioritas move Fake Out?|+3|+2|+1|+4|ultra
+Berapa base Speed Barraskewda?|136|130|140|138|ultra
+Berapa jumlah Pokemon yang memiliki ability Arena Trap (tanpa form berbeda dihitung terpisah)?|3|2|4|1|ultra
+Pokemon mana yang memiliki tepat 5 kelemahan tipe?|Abomasnow|Tyranitar|Garchomp|Weavile|ultra
+Berapa total bentuk Alcremie?|63|64|70|56|ultra
+Move mana yang gagal jika digunakan dua kali berturut-turut dan memiliki prioritas +2?|Protect|Detect|Quick Guard|Wide Guard|ultra
+Berapa base Attack Kartana?|181|170|190|175|ultra
+Arceus menciptakan trio pencipta waktu, ruang, dan antimateri dari telur yang ditemukan di mana?|Hall of Origin|Spear Pillar|Distortion World|Mt. Coronet|ultra
+Siapa Pokemon pertama yang tercipta menurut mitologi Sinnoh?|Arceus|Mew|Dialga|Giratina|ultra
+Siapa yang mengasingkan Giratina ke Distortion World?|Arceus|Dialga|Palkia|Cyrus|ultra
+Kitab kuno yang menjelaskan penciptaan dunia di Sinnoh disebut apa?|Canalave Library Myth|Old Sinnoh Text|Eterna Manuscript|Celestic Scroll|ultra
+Siapa pemimpin Celestic Town yang menjaga lore Sinnoh?|Cynthia's Grandmother|Cynthia|Volkner|Mars|ultra
+Pokemon apa yang dulu disembah sebagai dewa panen di Hisui?|Enamorus|Tornadus|Shaymin|Landorus|ultra
+Apa nama klan yang dipimpin Adaman di Hisui?|Diamond Clan|Pearl Clan|Galaxy Team|Survey Corps|ultra
+Apa nama klan yang dipimpin Irida?|Pearl Clan|Diamond Clan|Ginkgo Guild|Security Corps|ultra
+Siapa pemimpin Galaxy Expedition Team di Hisui?|Commander Kamado|Professor Laventon|Captain Cyllene|Beni|ultra
+Pokemon apa yang menyebabkan spacetime rift di Hisui?|Dialga atau Palkia|Giratina|Arceus|Darkrai|ultra
+Apa bentuk asli Dialga di Pokemon Legends Arceus disebut?|Origin Forme|Primal Form|Ancient Form|True Form|ultra
+Siapa leluhur langsung Professor Rowan di Hisui?|Commander Kamado|Professor Laventon|Adaman|Volo|ultra
+Volo sebenarnya menyamar sebagai apa?|Merchant Ginkgo Guild|Survey Corps Captain|Clan Leader|Professor|ultra
+Pokemon partner rahasia Volo saat final battle?|Giratina|Arceus|Spiritomb|Togekiss|ultra
+Apa nama dewa laut dalam mitologi Hoenn?|Kyogre|Lugia|Manaphy|Suicune|ultra
+Siapa yang membangunkan Groudon di Pokemon Emerald?|Maxie|Archie|Steven|Wallace|ultra
+Apa hubungan antara Unova Tao Trio menurut legenda?|Satu naga yang terpisah|Saudara kandung|Rival abadi|Guardian trio|ultra
+Naga asli Unova terpecah menjadi siapa?|Reshiram Zekrom Kyurem|Dialga Palkia Giratina|Latios Latias Rayquaza|Tornadus Thundurus Landorus|ultra
+Siapa raja kuno yang memiliki AZ’s Floette?|AZ|Lysandre|Sycamore|Diantha|ultra
+Berapa lama AZ hidup akibat Ultimate Weapon?|3000 tahun|1000 tahun|500 tahun|Abadi|ultra
+Apa nama senjata kuno Kalos?|Ultimate Weapon|Infinity Cannon|Eternal Beam|Primal Device|ultra
+Pokemon apa yang menjadi sumber energi Ultimate Weapon?|Xerneas atau Yveltal|Zygarde|Diancie|Hoopa|ultra
+Apa fungsi 100% Forme Zygarde dalam lore?|Menjaga keseimbangan ekosistem|Menghancurkan dunia|Menguasai waktu|Menyerap cahaya|ultra
+Siapa guardian deity Pulau Melemele?|Tapu Koko|Tapu Lele|Tapu Bulu|Tapu Fini|ultra
+Apa hubungan Cosmog dengan Solgaleo dan Lunala?|Pre-evolution|Saudara|Fusion|Guardian|ultra
+Necrozma disebut sebagai apa dalam lore Alola?|Blinding One|Dark King|Ultra Beast King|Prism Lord|ultra
+Siapa villain utama Pokemon Sun and Moon?|Lusamine|Guzma|Gladion|Faba|ultra
+Organisasi Aether Foundation secara rahasia meneliti apa?|Ultra Beast|Mega Evolution|Dynamax|Shadow Pokemon|ultra
+Eternatus berasal dari mana menurut lore Galar?|Meteor luar angkasa|Distortion World|Ultra Space|Deep Sea|ultra
+Peristiwa 3000 tahun lalu di Galar disebut apa?|Darkest Day|Eternal Night|Primal Storm|Galar Cataclysm|ultra
+Siapa yang menyegel Eternatus pertama kali?|Zacian dan Zamazenta|Leon|Rose|Hop|ultra
+Apa peran Calyrex di Crown Tundra?|Raja panen kuno|Dewa salju|Penjaga naga|Guardian laut|ultra
+Kuda legendaris Calyrex bernama?|Glastrier dan Spectrier|Keldeo dan Virizion|Cobalion dan Terrakion|Entei dan Raikou|ultra
+Dalam Cobblemon, Pokemon spawn dipengaruhi oleh apa?|Biome dan waktu|Level player|Jumlah badge|Cuaca saja|ultra
+Di Cobblemon, untuk evolve trade Pokemon dibutuhkan apa?|Link Cable item|Trading machine|Friendship|Level 40|ultra
+Cobblemon berjalan di atas engine apa?|Minecraft Fabric/Forge mod|Unity|Unreal Engine|Godot|ultra
+Dalam Cobblemon, shiny rate default adalah?|1/4096|1/8192|1/1024|1/2048|ultra
+Structure khusus tempat Legendary spawn di Cobblemon disebut?|Legendary Shrine|Raid Den|Time Altar|Boss Tower|ultra
+Dalam Cobblemon, EV diperoleh melalui apa?|Mengalahkan Pokemon|Menggunakan item saja|Naik level|Trade|ultra
+Cobblemon mengikuti mekanik generasi berapa secara default?|Gen 9|Gen 8|Gen 7|Gen 6|ultra
+Dalam lore Paldea, siapa penulis Scarlet/Violet Book?|Heath|Sada|Turo|Arven|ultra
+Paradox Pokemon dipercaya berasal dari mana menurut buku itu?|Masa lalu atau masa depan|Ultra Space|Distortion World|Dream World|ultra
+Siapa AI Professor terakhir di Area Zero?|AI Sada atau AI Turo|Clavell|Geeta|Arven|ultra
+Apa nama mesin yang memanggil Paradox Pokemon?|Time Machine|Tera Core|Infinity Engine|Zero Drive|ultra
+Terapagos bentuk lengkap disebut apa?|Terapagos Stellar Form|True Form|Origin Form|Crown Form|ultra
+Dalam lore Kitakami, Ogrepon memakai berapa topeng?|4|3|2|5|ultra
+Siapa Loyal Three di Kitakami?|Okidogi Munkidori Fezandipiti|Ting-Lu Chien-Pao Wo-Chien|Landorus Tornadus Thundurus|Uxie Mesprit Azelf|ultra
+Pokemon apa yang dikenal sebagai God of All Pokemon dalam berbagai teks?|Arceus|Mew|Giratina|Eternatus|ultra
+Siapa karakter yang terobsesi bertemu Arceus dan menjadi antagonis tersembunyi Legends Arceus?|Volo|Cyrus|Ghetsis|Lysandre|ultra

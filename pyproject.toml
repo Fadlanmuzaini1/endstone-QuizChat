@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "endstone-quizchat"
+version = "1.0.0"
+description = "Kuis berhadiah di chat: pertanyaan muncul otomatis, jawab dengan mengetik di chat."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+authors = [{ name = "QuizChat" }]
+
+[project.entry-points."endstone"]
+quizchat = "endstone_quizchat:QuizChatPlugin"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/endstone_quizchat"]

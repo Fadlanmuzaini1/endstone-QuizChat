@@ -1,0 +1,111 @@
+# ==========================================================
+#  QuizChat - Konfigurasi
+#  Kode warna: gunakan & (contoh &a = hijau, &e = kuning, &l = tebal)
+#  Setelah mengubah file ini jalankan:  /quiz reload
+# ==========================================================
+
+# Pertanyaan muncul setiap berapa menit (boleh desimal, mis. 0.5 = 30 detik)
+interval_minutes = 10
+
+# Lama waktu menjawab setelah pertanyaan muncul (detik)
+answer_time_seconds = 30
+
+# Pertanyaan hanya muncul jika pemain online minimal sekian orang
+min_players = 1
+
+# true  = hanya penjawab benar PERTAMA yang dapat hadiah, kuis langsung selesai
+# false = semua yang menjawab benar sebelum waktu habis dapat hadiah
+only_first_winner = true
+
+# true = tampilkan pilihan A/B/C/D (boleh jawab huruf atau teks jawabannya)
+# false = tanpa pilihan, pemain harus mengetik jawaban yang tepat
+show_options = true
+
+# true = pesan jawaban pemain disembunyikan dari chat umum (agar jawaban tidak bocor)
+hide_answers_in_chat = true
+
+# Jika diisi (mis. "!"), hanya pesan berawalan itu yang dianggap jawaban,
+# sehingga chat biasa tidak ikut "menghabiskan" kesempatan menjawab.
+# Kosongkan ("") agar SEMUA pesan chat dianggap jawaban selama kuis aktif.
+answer_prefix = ""
+
+# File bank pertanyaan (di folder plugins/quizchat/)
+questions_file = "questions.txt"
+
+# Awalan pesan plugin
+prefix = "&l&6[Kuis]&r "
+
+# Peluang tiap tingkat kesulitan muncul (bobot relatif, bukan harus 100).
+# Isi 0 untuk menonaktifkan tingkat tertentu.
+[difficulty_weights]
+easy = 50
+medium = 30
+hard = 15
+ultrahard = 5
+
+# ----------------------------------------------------------
+# HADIAH PER KATEGORI
+#   name     : nama yang tampil di chat
+#   color    : warna nama kategori
+#   text     : teks hadiah yang ditampilkan ke pemain
+#   commands : daftar perintah yang dijalankan console saat menang.
+#              {player} = nama pemenang, {difficulty} = nama kategori.
+#              Bisa dipakai untuk item, xp, uang (plugin ekonomi), dll.
+# ----------------------------------------------------------
+[rewards.easy]
+name = "EASY"
+color = "&a"
+text = "5x Iron Ingot"
+commands = [
+  'give "{player}" iron_ingot 5',
+]
+
+[rewards.medium]
+name = "MEDIUM"
+color = "&e"
+text = "5x Gold Ingot + 5 Level XP"
+commands = [
+  'give "{player}" gold_ingot 5',
+  'xp 5L "{player}"',
+]
+
+[rewards.hard]
+name = "HARD"
+color = "&c"
+text = "3x Diamond + 10 Level XP"
+commands = [
+  'give "{player}" diamond 3',
+  'xp 10L "{player}"',
+]
+
+[rewards.ultrahard]
+name = "ULTRA HARD"
+color = "&5"
+text = "1x Netherite Ingot + 5x Diamond + 30 Level XP"
+commands = [
+  'give "{player}" netherite_ingot 1',
+  'give "{player}" diamond 5',
+  'xp 30L "{player}"',
+]
+
+# ----------------------------------------------------------
+# PESAN (boleh diubah). Placeholder yang tersedia tertera di tiap pesan.
+# ----------------------------------------------------------
+[messages]
+# {color} {category} {reward} {question} {seconds}
+question_header = "{prefix}{color}&l{category} &r&7| Hadiah: &e{reward}"
+question_body = "&f{question}"
+question_footer = "&7Ketik jawabanmu di chat! &cSalah = tidak bisa menjawab lagi. &7(Waktu: {seconds} detik)"
+# {letter} {option}
+option_line = "&b{letter}. &f{option}"
+
+# {player} {reward} {answer}
+correct_broadcast = "{prefix}&a{player} &fmenjawab benar! Jawaban: &e{answer} &7| Hadiah: &e{reward}"
+# dikirim ke pemain yang salah
+wrong_private = "{prefix}&cJawabanmu salah! Kamu tidak bisa menjawab lagi di pertanyaan ini."
+# {answer}
+timeout_no_winner = "{prefix}&cWaktu habis! Tidak ada yang menjawab benar. Jawaban: &e{answer}"
+all_failed = "{prefix}&cSemua pemain sudah salah menjawab. Jawaban: &e{answer}"
+# {winners} (dipakai saat only_first_winner = false)
+timeout_with_winners = "{prefix}&fKuis selesai! Pemenang: &a{winners}"
+stopped = "{prefix}&7Kuis dihentikan oleh admin. Jawaban: &e{answer}"
